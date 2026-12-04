@@ -51,7 +51,7 @@ expense_tracker/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/r-tarunn/personal-expense-tracker.git
 ```
 
 2. Navigate into the project:
