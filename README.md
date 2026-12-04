@@ -37,8 +37,13 @@ expense_tracker/
 ├── README.md
 │
 ├── static/
-│   └── css/
-│       └── style.css
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── dashboard-top.png
+│       ├── dashboard-bottom.png
+│       ├── add-expense.png
+│       └── edit-expense.png
 │
 └── templates/
     ├── index.html
